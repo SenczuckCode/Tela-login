@@ -1,0 +1,69 @@
+ :root{
+   --cor-fundo: #1F262E;
+   --cor-fundo-2:#03dc03;
+   --cor-forms: #ffffff;
+   --cor-texto: white;
+   --cor-erro:  #FF746C;
+   --cor-sucesso:#80FF80;
+ }
+
+  *{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+
+
+ body{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 5%;
+    align-items: flex-start;
+    
+
+    color: var(--cor-texto);
+    background-color: var(--cor-fundo);
+ }
+
+ main{
+    padding: 3%;
+    gap: 1%;
+
+    border-radius: 10%;
+    background-color: var(--cor-fundo-2);
+ }
+
+ #form-login{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+ }
+
+ #form-login input{
+    border-radius: 5%;
+    padding: 5px;
+    border: solid var(--cor-forms);
+ }
+
+ #form-login button{
+    border: solid var(--cor-forms);
+    border-radius: 10px;
+ }
+
+ .toggle{
+    text-align: center;
+    margin-top: 10px;
+    cursor: pointer;
+    color: var(--cor-texto);
+ }
+
+ .erro{
+    color: var(--cor-erro);
+    font-size: 12px;
+    text-align: center;
+ }
+
+ .sucesso{
+    color: var(--cor-sucesso);
+    font-size: 12px;
+    text-align: center;
+ }
